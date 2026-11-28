@@ -15,7 +15,13 @@ Built from the ground up in **C++20 + Qt 6 / QML** — zero Electron, zero brows
 
 </div>
 
-<!-- TODO: Add dark/light hero screenshot or GIF using GitHub <picture> prefers-color-scheme -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.png">
+    <img alt="Gcode desktop AI coding agent workspace (dark and light themes)" src="assets/hero-dark.png" width="100%">
+  </picture>
+</p>
 
 > **Releases & Issues repository.** Prebuilt binaries are published in [Releases](https://github.com/Nicbos/Gcode/releases). Use [Issues](https://github.com/Nicbos/Gcode/issues) to report bugs or request features.
 
