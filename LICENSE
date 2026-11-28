@@ -1,0 +1,53 @@
+Gcode — Proprietary Software License
+
+Copyright (c) 2026 Nicbos. All rights reserved.
+
+1. Grant of License
+   You are granted a non-exclusive, non-transferable, revocable license to
+   download and use the Gcode executable binaries ("Software") for personal or
+   commercial purposes at no charge.
+
+2. Restrictions
+   You may not:
+   - Redistribute, sell, sublicense, or host the Software without prior written
+     permission from the copyright holder;
+   - Decompile, disassemble, or reverse engineer the proprietary portions of
+     the Software, except to the extent permitted by applicable law or required
+     to exercise your rights under the LGPLv3 license for dynamically linked
+     libraries (see Section 4).
+
+3. Disclaimer of Warranty & Limitation of Liability
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING
+   FROM OR IN CONNECTION WITH THE SOFTWARE OR THE USE OF THE SOFTWARE.
+
+4. Third-Party Open-Source Software Notices
+   Built with Qt 6 (LGPLv3).
+
+   The distributed binary packages dynamically link against or bundle the
+   following third-party open-source components, each governed by its own
+   license:
+
+   - Qt 6 (Core, Gui, Quick, QuickControls2, Network, Concurrent, DBus,
+     WebEngineQuick, Svg, ShaderTools)
+     License: GNU Lesser General Public License v3.0 (LGPLv3)
+     https://www.qt.io/licensing/
+     https://www.gnu.org/licenses/lgpl-3.0.html
+
+   - KDE Frameworks (KF6SyntaxHighlighting, KF6Pty, KF6CoreAddons, KF6I18n)
+     License: MIT / GNU LGPLv2.1 or later
+     https://api.kde.org/frameworks/
+
+   - libghostty-vt
+     License: MIT License
+     https://ghostty.org/
+
+   - Inter Font Family
+     License: SIL Open Font License 1.1
+     https://rsms.me/inter/
+
+   - JetBrains Mono Font Family
+     License: SIL Open Font License 1.1
+     https://www.jetbrains.com/lp/mono/

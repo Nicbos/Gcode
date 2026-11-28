@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="356" viewBox="0 0 920 356" role="img" aria-label="Gcode GLM 5.4 Benchmark">
+  <defs>
+    <style>
+      .sans { font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+      .mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="919" height="355" rx="14" fill="#1c1b1a" stroke="#383530"/>
+  <text x="28" y="40" class="sans" font-size="18" font-weight="700" fill="#f2efea">Head-to-Head Benchmark · zai:glm-5.4</text>
+  <text x="28" y="61" class="sans" font-size="12.5" fill="#9a9389">4 real-world tasks (ep-sales-csv, orders-live, youtube-dl-4, thefuck-4) · effort=low · lower is better</text>
+  <rect x="742" y="22" width="150" height="28" rx="14" fill="#24311e"/>
+  <text x="817" y="40" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#a1c181">Gcode: 4/4 solved</text>
+  <rect x="28" y="84" width="276" height="224" rx="10" fill="#252422" stroke="#383530"/>
+  <text x="44" y="112" class="sans" font-size="13.5" font-weight="600" fill="#f2efea">Mean Time / Task</text>
+  <rect x="173.0" y="97" width="117.0" height="21" rx="10.5" fill="#243242"/>
+  <text x="231.5" y="111" text-anchor="middle" class="sans" font-size="10.5" font-weight="600" fill="#9bc3f0">1.5–2.5× faster</text>
+  <text x="44" y="146" class="sans" font-size="12" font-weight="700" fill="#f2efea">Gcode<tspan dx="5" fill="#d07277" font-weight="500" font-size="10.5"></tspan></text>
+  <text x="288" y="146" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#9bc3f0">87 s</text>
+  <rect x="44" y="153" width="244" height="9" rx="4.5" fill="#302e2b"/>
+  <rect x="44" y="153" width="97.8" height="9" rx="4.5" fill="#9bc3f0"/>
+  <text x="44" y="186" class="sans" font-size="12" font-weight="500" fill="#c3bcb2">Claude Code<tspan fill="#d07277" font-weight="500" font-size="10.5">&#160;(3/4)</tspan></text>
+  <text x="288" y="186" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#c3bcb2">125 s</text>
+  <rect x="44" y="193" width="244" height="9" rx="4.5" fill="#302e2b"/>
+  <rect x="44" y="193" width="140.6" height="9" rx="4.5" fill="#4c4641"/>
+  <text x="44" y="226" class="sans" font-size="12" font-weight="500" fill="#c3bcb2">ZCode<tspan dx="5" fill="#d07277" font-weight="500" font-size="10.5"></tspan></text>
+  <text x="288" y="226" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#c3bcb2">131 s</text>
+  <rect x="44" y="233" width="244" height="9" rx="4.5" fill="#302e2b"/>
+  <rect x="44" y="233" width="147.3" height="9" rx="4.5" fill="#5a554e"/>
+  <text x="44" y="266" class="sans" font-size="12" font-weight="500" fill="#c3bcb2">opencode<tspan fill="#d07277" font-weight="500" font-size="10.5">&#160;(3/4)</tspan></text>
+  <text x="288" y="266" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#c3bcb2">217 s</text>
+  <rect x="44" y="273" width="244" height="9" rx="4.5" fill="#302e2b"/>
+  <rect x="44" y="273" width="244.0" height="9" rx="4.5" fill="#4c4641"/>
+  <rect x="322" y="84" width="276" height="224" rx="10" fill="#252422" stroke="#383530"/>
+  <text x="338" y="112" class="sans" font-size="13.5" font-weight="600" fill="#f2efea">Total Cost (4 Tasks)</text>
+  <rect x="493.4" y="97" width="90.6" height="21" rx="10.5" fill="#24311e"/>
+  <text x="538.7" y="111" text-anchor="middle" class="sans" font-size="10.5" font-weight="600" fill="#a1c181">~2× cheaper</text>
+  <text x="338" y="146" class="sans" font-size="12" font-weight="700" fill="#f2efea">Gcode<tspan dx="5" fill="#d07277" font-weight="500" font-size="10.5"></tspan></text>
+  <text x="582" y="146" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#a1c181">$0.35</text>
+  <rect x="338" y="153" width="244" height="9" rx="4.5" fill="#302e2b"/>
+  <rect x="338" y="153" width="123.3" height="9" rx="4.5" fill="#a1c181"/>
+  <text x="338" y="186" class="sans" font-size="12" font-weight="500" fill="#c3bcb2">opencode<tspan fill="#d07277" font-weight="500" font-size="10.5">&#160;(3/4)</tspan></text>
+  <text x="582" y="186" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#c3bcb2">$0.51</text>
+  <rect x="338" y="193" width="244" height="9" rx="4.5" fill="#302e2b"/>
+  <rect x="338" y="193" width="178.7" height="9" rx="4.5" fill="#4c4641"/>
+  <text x="338" y="226" class="sans" font-size="12" font-weight="500" fill="#c3bcb2">Claude Code<tspan fill="#d07277" font-weight="500" font-size="10.5">&#160;(3/4)</tspan></text>
+  <text x="582" y="226" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#c3bcb2">$0.64</text>
+  <rect x="338" y="233" width="244" height="9" rx="4.5" fill="#302e2b"/>
+  <rect x="338" y="233" width="224.4" height="9" rx="4.5" fill="#4c4641"/>
+  <text x="338" y="266" class="sans" font-size="12" font-weight="500" fill="#c3bcb2">ZCode<tspan dx="5" fill="#d07277" font-weight="500" font-size="10.5"></tspan></text>
+  <text x="582" y="266" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#c3bcb2">$0.70</text>
+  <rect x="338" y="273" width="244" height="9" rx="4.5" fill="#302e2b"/>
+  <rect x="338" y="273" width="244.0" height="9" rx="4.5" fill="#5a554e"/>
+  <rect x="616" y="84" width="276" height="224" rx="10" fill="#252422" stroke="#383530"/>
+  <text x="632" y="112" class="sans" font-size="13.5" font-weight="600" fill="#f2efea">Input Tokens / Task</text>
+  <rect x="774.2" y="97" width="103.8" height="21" rx="10.5" fill="#243242"/>
+  <text x="826.1" y="111" text-anchor="middle" class="sans" font-size="10.5" font-weight="600" fill="#9bc3f0">2.1–2.4× less</text>
+  <text x="632" y="146" class="sans" font-size="12" font-weight="700" fill="#f2efea">Gcode<tspan dx="5" fill="#d07277" font-weight="500" font-size="10.5"></tspan></text>
+  <text x="876" y="146" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#9bc3f0">188k</text>
+  <rect x="632" y="153" width="244" height="9" rx="4.5" fill="#302e2b"/>
+  <rect x="632" y="153" width="103.5" height="9" rx="4.5" fill="#9bc3f0"/>
+  <text x="632" y="186" class="sans" font-size="12" font-weight="500" fill="#c3bcb2">opencode<tspan fill="#d07277" font-weight="500" font-size="10.5">&#160;(3/4)</tspan></text>
+  <text x="876" y="186" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#c3bcb2">289k</text>
+  <rect x="632" y="193" width="244" height="9" rx="4.5" fill="#302e2b"/>
+  <rect x="632" y="193" width="159.0" height="9" rx="4.5" fill="#4c4641"/>
+  <text x="632" y="226" class="sans" font-size="12" font-weight="500" fill="#c3bcb2">Claude Code<tspan fill="#d07277" font-weight="500" font-size="10.5">&#160;(3/4)</tspan></text>
+  <text x="876" y="226" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#c3bcb2">403k</text>
+  <rect x="632" y="233" width="244" height="9" rx="4.5" fill="#302e2b"/>
+  <rect x="632" y="233" width="221.6" height="9" rx="4.5" fill="#4c4641"/>
+  <text x="632" y="266" class="sans" font-size="12" font-weight="500" fill="#c3bcb2">ZCode<tspan dx="5" fill="#d07277" font-weight="500" font-size="10.5"></tspan></text>
+  <text x="876" y="266" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#c3bcb2">444k</text>
+  <rect x="632" y="273" width="244" height="9" rx="4.5" fill="#302e2b"/>
+  <rect x="632" y="273" width="244.0" height="9" rx="4.5" fill="#5a554e"/>
+  <text x="28" y="334" class="sans" font-size="11.5" fill="#9a9389">Solved: Gcode 4/4 · ZCode 4/4 · Claude Code 3/4 · opencode 3/4</text>
+  <text x="892" y="334" text-anchor="end" class="mono" font-size="11" fill="#9a9389">API requests: Gcode 41 vs Claude 51 · ZCode 59 · opencode 71</text>
+</svg>
